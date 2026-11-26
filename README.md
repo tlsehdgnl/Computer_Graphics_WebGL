@@ -3,7 +3,9 @@
 라이브러리 없이 **WebGL 2 + GLSL**로 직접 만든 1인칭 3D 웹 게임입니다.
 선택지가 늘어날수록 결정은 더 어려워지는지, 플레이어가 문을 고르는 데 걸린 시간을 재서 보여줍니다.
 
-**▶ 플레이: https://tlsehdgnl.github.io/computer_graphics_webgl/**
+**▶ 플레이: https://tlsehdgnl.github.io/Computer_Graphics_WebGL/**
+
+![게임 화면](docs/screenshot.jpg)
 
 > 컴퓨터그래픽스 과목 프로젝트 · 신동휘 (20235197)
 
